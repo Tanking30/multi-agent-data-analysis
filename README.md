@@ -192,7 +192,7 @@ npm.cmd --prefix web run build
 
 ### 数据来源与环境重建
 
-源码和小型合成样例由 [GitHub 私有仓库](https://github.com/Tanking30/multi-agent-data-analysis) 管理。获得仓库访问权限后，可以用 `git clone https://github.com/Tanking30/multi-agent-data-analysis.git` 下载，再按下方步骤重建运行环境。`.env`、本机分析历史、依赖与构建产物、验收原始文件、验收产物和原始参考 PDF 保存在本机。
+源码和小型合成样例可从 [GitHub 公有仓库](https://github.com/Tanking30/multi-agent-data-analysis) 获取。用 `git clone https://github.com/Tanking30/multi-agent-data-analysis.git` 下载后，按下方步骤重建运行环境。`.env`、本机分析历史、依赖与构建产物、验收原始文件、验收产物和原始参考 PDF 保存在本机。
 
 本机验收原始公开文件位于 `data/acceptance/`。从新目录复验时，可从下列来源取得相同文件并放入该目录。程序读取固定版本时校验 SHA-256。公开数据用于复验分析结果，支付演练由 [samples.py](studio/samples.py) 独立生成。
 
