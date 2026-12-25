@@ -1,0 +1,9 @@
+duckdb>=1.4.4,<2
+fastapi>=0.128,<1
+pydantic>=2.12,<3
+httpx>=0.28,<1
+langgraph>=1.0.8,<2
+python-calamine>=0.5,<1
+python-dotenv>=1,<2
+tzdata
+uvicorn>=0.36,<1

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.env
+.runtime/
+node_modules/
+web/dist/
+test-results/
+data/acceptance/
+*.pdf
+*.log

@@ -1,0 +1,5 @@
+-r requirements.in
+playwright>=1.52,<2
+pytest>=8.4,<10
+psutil>=7,<8
+ruff>=0.12,<1
